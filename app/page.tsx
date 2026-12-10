@@ -11,7 +11,7 @@ const selectedProjects = [...projects].sort((a, b) => {
   return (priority.indexOf(a.slug) === -1 ? 3 : priority.indexOf(a.slug)) - (priority.indexOf(b.slug) === -1 ? 3 : priority.indexOf(b.slug));
 });
 const experience = [
-  ["Jan 2025 – Nov 2025", "Junior Data Analyst Intern", "ATS Company", "Cleaned and consolidated records from several sources in Python and Excel. Automated a weekly reporting step that had previously been done by hand."],
+  ["Jan 2025 – Nov 2025", "Junior Data Analyst", "ATS Company", "Cleaned and consolidated records from several sources in Python and Excel. Automated a weekly reporting step that had previously been done by hand."],
   ["Jun 2024 – Aug 2024", "Data Science Intern", "Misr Technology Services", "Built and compared several Scikit-learn models, then selected the best. Reached 95% accuracy through preprocessing and feature engineering."],
   ["Apr 2024 – Jun 2024", "Cyber Security Intern", "Optima Professional Services", "Completed practical training in cybersecurity fundamentals, common threats and security controls. Performed basic vulnerability analysis and documented findings with recommended mitigations."],
   ["Jun 2023 – Aug 2023", "Software Engineer Intern", "Global Knowledge", "Built features and fixed defects in an existing production codebase. Applied OOP and debugging practices to maintain shared components."],
