@@ -16,7 +16,7 @@ const experience = [
   ["Apr 2024 – Jun 2024", "Cyber Security Intern", "Optima Professional Services", "Completed practical training in cybersecurity fundamentals, common threats and security controls. Performed basic vulnerability analysis and documented findings with recommended mitigations."],
   ["Jun 2023 – Aug 2023", "Software Engineer Intern", "Global Knowledge", "Built features and fixed defects in an existing production codebase. Applied OOP and debugging practices to maintain shared components."],
 ];
-const education = { degree: "B.Sc. in Computer Engineering", school: "German University in Cairo (GUC)", period: "Sep 2021 – Jun 2026", overallGrade: "Very Good", project: "Microarray Gene Classification — 97% accuracy (Excellent)" };
+const education = { degree: "B.Sc. in Computer Engineering", school: "German University in Cairo (GUC)", period: "Sep 2021 – Jun 2026", overallGrade: "Excellent", project: "Microarray Gene Classification — 97% accuracy (Excellent)" };
 
 export default function Home() {
   return <main id="home" className="min-h-screen"><Navbar />
