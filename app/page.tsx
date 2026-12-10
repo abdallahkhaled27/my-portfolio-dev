@@ -11,11 +11,12 @@ const selectedProjects = [...projects].sort((a, b) => {
   return (priority.indexOf(a.slug) === -1 ? 3 : priority.indexOf(a.slug)) - (priority.indexOf(b.slug) === -1 ? 3 : priority.indexOf(b.slug));
 });
 const experience = [
-  ["Jun 2025 – Aug 2025", "Data Analyst Intern", "ATS Company", "Cleaned and consolidated records from several sources in Python and Excel. Automated a weekly reporting step that had previously been done by hand."],
-  ["Jun 2024 – Aug 2024", "Data Science Intern", "MTS Company", "Built and compared several Scikit-learn models, then selected the best. Reached 95% accuracy through preprocessing and feature engineering."],
+  ["Jan 2025 – Nov 2025", "Junior Data Analyst Intern", "ATS Company", "Cleaned and consolidated records from several sources in Python and Excel. Automated a weekly reporting step that had previously been done by hand."],
+  ["Jun 2024 – Aug 2024", "Data Science Intern", "Misr Technology Services", "Built and compared several Scikit-learn models, then selected the best. Reached 95% accuracy through preprocessing and feature engineering."],
+  ["Apr 2024 – Jun 2024", "Cyber Security Intern", "Optima Professional Services", "Completed practical training in cybersecurity fundamentals, common threats and security controls. Performed basic vulnerability analysis and documented findings with recommended mitigations."],
   ["Jun 2023 – Aug 2023", "Software Engineer Intern", "Global Knowledge", "Built features and fixed defects in an existing production codebase. Applied OOP and debugging practices to maintain shared components."],
 ];
-const education = { degree: "B.Sc. in Computer Engineering", school: "German University in Cairo (GUC)", period: "Sep 2021 – Jun 2026", gpa: "2.29/5.0 German scale (1.0 = best) ≈ 3.1/4.0 US", overallGrade: "Very Good", project: "Microarray Gene Classification — 97% accuracy (Excellent)" };
+const education = { degree: "B.Sc. in Computer Engineering", school: "German University in Cairo (GUC)", period: "Sep 2021 – Jun 2026", gpa: "2.29 (German scale, 1.0 = best)", overallGrade: "Very Good", project: "Microarray Gene Classification — 97% accuracy (Excellent)" };
 
 export default function Home() {
   return <main id="home" className="min-h-screen"><Navbar />
